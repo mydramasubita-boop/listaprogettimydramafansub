@@ -1,5 +1,64 @@
 [
   {
+    "id_progetto": "drama-corea-buried-hearts-sub-ita-2025-001",
+    "tipo": "serie",
+    "titolo": "Buried Hearts sub ita (2025)",
+    "descrizione": "Seo Dong-ju sottrae 2 mila miliardi di won ai fondi neri della politica per sopravvivere, ma viene ucciso da un uomo di potere che ignora l'attacco informatico. Dong-ju torna per vendicarsi.",
+    "macro_categoria": "drama",
+    "sub_categoria": "COREA",
+    "generi": [
+      "14+",
+      "Crimine",
+      "Politico",
+      "Thriller"
+    ],
+    "attori": [
+      "Park Hyung-sik",
+      "Heo Joon-ho",
+      "Lee Hae-young",
+      "Hong Hwa-yeon",
+      "Woo Hyun"
+    ],
+    "url_poster_verticale": "https://mydrama.altervista.org/wp-content/uploads/2026/11/buried-hearts.jpg",
+    "video_data": {
+      "is_serie": true,
+      "episodi": [
+        {
+          "titolo_episodio": "01",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/COREA/buried.hearts/buried.hearts.01_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "02",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/COREA/buried.hearts/buried.hearts.02_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "03",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/COREA/buried.hearts/buried.hearts.03_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "04",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/COREA/buried.hearts/buried.hearts.04_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "05",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/COREA/buried.hearts/buried.hearts.05_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "06",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/COREA/buried.hearts/buried.hearts.06_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "07",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/COREA/buried.hearts/buried.hearts.07_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "08",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/COREA/buried.hearts/buried.hearts.08_ITA.mp4"
+        }
+      ]
+    }
+  },
+  {
     "id_progetto": "film-giappone-oni-no-hanayome-sub-ita-2026-001",
     "tipo": "film",
     "titolo": "Oni no Hanayome sub ita (2026)",
