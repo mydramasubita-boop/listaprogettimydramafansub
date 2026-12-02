@@ -1,5 +1,105 @@
 [
   {
+    "id_progetto": "mini-cina-a-lucid-dream-sub-ita-2024-001",
+    "tipo": "serie",
+    "titolo": "A Lucid Dream sub ita (2024)",
+    "descrizione": "Zhang Yimeng è una donna dei giorni nostri convinta di essere una principessa finita per magia in un antico regno. Suo padre e lo psichiatra Song Jingcheng organizzano una terapia basata sul teatro: la ricostruzione di quel passato in cui lei crede di vivere. Ma tra finzione e realtà il confine diventa sempre più incerto...",
+    "macro_categoria": "mini-e-web-drama",
+    "sub_categoria": "CINA",
+    "generi": [
+      "14+",
+      "Costume",
+      "Commedia",
+      "Psicologico",
+      "Romantico"
+    ],
+    "attori": [
+      "Wang Yajia",
+      "Cheng Yufeng",
+      "Cheng Qimeng",
+      "Yu Kaining",
+      "Lou Xinyue"
+    ],
+    "url_poster_verticale": "https://mydrama.altervista.org/wp-content/uploads/2026/12/a-lucid-dream.jpg",
+    "video_data": {
+      "is_serie": true,
+      "episodi": [
+        {
+          "titolo_episodio": "01",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/MINI%20WEB%20DRAMA/CINA/a_lucid_dream/LucidDream01_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "02",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/MINI%20WEB%20DRAMA/CINA/a_lucid_dream/LucidDream02_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "03",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/MINI%20WEB%20DRAMA/CINA/a_lucid_dream/LucidDream03_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "04",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/MINI%20WEB%20DRAMA/CINA/a_lucid_dream/LucidDream04_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "05",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/MINI%20WEB%20DRAMA/CINA/a_lucid_dream/LucidDream05_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "06",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/MINI%20WEB%20DRAMA/CINA/a_lucid_dream/LucidDream06_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "07",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/MINI%20WEB%20DRAMA/CINA/a_lucid_dream/LucidDream07_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "08",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/MINI%20WEB%20DRAMA/CINA/a_lucid_dream/LucidDream08_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "09",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/MINI%20WEB%20DRAMA/CINA/a_lucid_dream/LucidDream09_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "10",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/MINI%20WEB%20DRAMA/CINA/a_lucid_dream/LucidDream10_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "11",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/MINI%20WEB%20DRAMA/CINA/a_lucid_dream/LucidDream11_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "12",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/MINI%20WEB%20DRAMA/CINA/a_lucid_dream/LucidDream12_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "13",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/MINI%20WEB%20DRAMA/CINA/a_lucid_dream/LucidDream13_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "14",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/MINI%20WEB%20DRAMA/CINA/a_lucid_dream/LucidDream14_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "15",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/MINI%20WEB%20DRAMA/CINA/a_lucid_dream/LucidDream15_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "16",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/MINI%20WEB%20DRAMA/CINA/a_lucid_dream/LucidDream16_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "17",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/MINI%20WEB%20DRAMA/CINA/a_lucid_dream/LucidDream17_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "18",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/MINI%20WEB%20DRAMA/CINA/a_lucid_dream/LucidDream18_ITA.mp4"
+        }
+      ]
+    }
+  },
+  {
     "id_progetto": "drama-corea-buried-hearts-sub-ita-2025-001",
     "tipo": "serie",
     "titolo": "Buried Hearts sub ita (2025)",
