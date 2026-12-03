@@ -1,5 +1,28 @@
 [
   {
+    "id_progetto": "film-giappone-ore-monogatari-sub-ita-2015-001",
+    "tipo": "film",
+    "titolo": "Ore Monogatari sub ita (2015)",
+    "descrizione": "Takeo Gouda è un liceale altissimo e robusto, dal cuore gentile, che le ragazze non notano mai perché preferiscono il suo bellissimo amico d'infanzia Sunakawa. Tutto cambia quando salva Yamato da un molestatore sul treno e si chiede se quello possa essere l'inizio di un amore...",
+    "macro_categoria": "film",
+    "sub_categoria": "Giappone",
+    "generi": [
+      "14+",
+      "Commedia Romantica",
+      "Scolastico"
+    ],
+    "attori": [
+      "Ryohei Suzuki",
+      "Mei Nagano",
+      "Kentaro Sakaguchi"
+    ],
+    "url_poster_verticale": "https://mydrama.altervista.org/wp-content/uploads/2026/12/ore-monogatari1.jpg",
+    "video_data": {
+      "is_serie": false,
+      "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/FILM/GIAPPONE/ore.monogatari.mp4"
+    }
+  },
+  {
     "id_progetto": "mini-cina-a-lucid-dream-sub-ita-2024-001",
     "tipo": "serie",
     "titolo": "A Lucid Dream sub ita (2024)",
