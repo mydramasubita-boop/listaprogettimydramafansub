@@ -1,5 +1,31 @@
 [
   {
+    "id_progetto": "film-cina-honey-money-phony-sub-ita-2024-001",
+    "tipo": "film",
+    "titolo": "Honey Money Phony sub ita (2024)",
+    "descrizione": "Lin Qinglang è una ragazza che lavora sodo e si ritrova all'improvviso con un debito enorme, dopo essere stata ingannata dal fidanzato. Per rimediare incontra Ouyang Hui, truffatore con una lunga fedina penale, e insieme danno vita a un gioco di inganni e di amore...",
+    "macro_categoria": "film",
+    "sub_categoria": "CINA",
+    "generi": [
+      "14+",
+      "Commedia",
+      "Crimine",
+      "Romantico"
+    ],
+    "attori": [
+      "Jin Chen",
+      "Sun Yang",
+      "Li Xueqin",
+      "Wang Hao",
+      "Wang Yaoqing"
+    ],
+    "url_poster_verticale": "https://mydrama.altervista.org/wp-content/uploads/2026/12/honey.money_.phony_.jpg",
+    "video_data": {
+      "is_serie": false,
+      "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/FILM/CINA/honey.money.phony.mp4"
+    }
+  },
+  {
     "id_progetto": "film-giappone-ore-monogatari-sub-ita-2015-001",
     "tipo": "film",
     "titolo": "Ore Monogatari sub ita (2015)",
