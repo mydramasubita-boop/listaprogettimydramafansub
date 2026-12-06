@@ -1,5 +1,53 @@
 [
   {
+    "id_progetto": "drama-giappone-koi-desu-yankee-kun-to-hakujou-garu-001",
+    "tipo": "serie",
+    "titolo": "Koi Desu Yankee-kun to Hakujou Garu sub ita (2021)",
+    "descrizione": "Yukiko Akaza è una studentessa di una scuola per non vedenti. Ha una forte ambliopia, distingue solo luce e colori in modo sfocato e quando esce usa un bastone bianco. Un giorno incontra Morio Kurokawa, un teppista dal temperamento focoso ma dal cuore sincero. Tra litigi, malintesi e tanta ironia, i due iniziano a capirsi e ad avvicinarsi...",
+    "macro_categoria": "drama",
+    "sub_categoria": "GIAPPONE",
+    "generi": [
+      "Commedia Romantica",
+      "Disabilità",
+      "Live Action",
+      "Vita"
+    ],
+    "attori": [
+      "Hana Sugisaki",
+      "Yosuke Sugino",
+      "Nao",
+      "Goro Kishitani",
+      "Nobuyuki Suzuki",
+      "Momoko Tanabe"
+    ],
+    "url_poster_verticale": "Hana Sugisaki, Yosuke Sugino, Nao, Goro Kishitani, Nobuyuki Suzuki, Momoko Tanabe",
+    "video_data": {
+      "is_serie": true,
+      "episodi": [
+        {
+          "titolo_episodio": "01",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/GIAPPONE/koi.desu/koi.desu.01.mp4"
+        },
+        {
+          "titolo_episodio": "02",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/GIAPPONE/koi.desu/koi.desu.02.mp4"
+        },
+        {
+          "titolo_episodio": "03",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/GIAPPONE/koi.desu/koi.desu.03.mp4"
+        },
+        {
+          "titolo_episodio": "04",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/GIAPPONE/koi.desu/koi.desu.04.mp4"
+        },
+        {
+          "titolo_episodio": "05",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/GIAPPONE/koi.desu/koi.desu.05.mp4"
+        }
+      ]
+    }
+  },
+  {
     "id_progetto": "film-cina-honey-money-phony-sub-ita-2024-001",
     "tipo": "film",
     "titolo": "Honey Money Phony sub ita (2024)",
