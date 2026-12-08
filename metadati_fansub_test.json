@@ -1,5 +1,33 @@
 [
   {
+    "id_progetto": "film-corea-my-love-my-bride-sub-ita-2014-001",
+    "tipo": "film",
+    "titolo": "My Love, My Bride sub ita (2014)",
+    "descrizione": "Young Min e Mi Young sono una giovane coppia che si sposa dopo quattro anni di fidanzamento. Finita la luna di miele, i due cominciano a litigare. Quando Mi Young incontra il suo ex capo e Young Min si fa un'idea sbagliata, la coppia deve lottare per far funzionare il matrimonio...",
+    "macro_categoria": "film",
+    "sub_categoria": "Corea",
+    "generi": [
+      "14+",
+      "Drammatico",
+      "Commedia",
+      "Remake",
+      "Romantico"
+    ],
+    "attori": [
+      "Jo Jung Suk",
+      "Shin Min Ah",
+      "Bae Seong Woo",
+      "Lee Si Eon",
+      "Ra Mi Ran",
+      "Yoo Ha Joon"
+    ],
+    "url_poster_verticale": "https://mydrama.altervista.org/wp-content/uploads/2026/12/my.love_.my_.bride_.jpg",
+    "video_data": {
+      "is_serie": false,
+      "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/FILM/COREA/My.Love.My.Bride.mp4"
+    }
+  },
+  {
     "id_progetto": "drama-giappone-koi-desu-yankee-kun-to-hakujou-garu-001",
     "tipo": "serie",
     "titolo": "Koi Desu Yankee-kun to Hakujou Garu sub ita (2021)",
