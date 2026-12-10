@@ -1,5 +1,31 @@
 [
   {
+    "id_progetto": "film-cina-per-aspera-ad-astra-sub-ita-2026-001",
+    "tipo": "film",
+    "titolo": "Per Aspera Ad Astra sub ita (2026)",
+    "descrizione": "Li Simeng è una studentessa che si prepara a un esame quando uno sconosciuto, Xu Tianbiao, irrompe e la trascina fuori dall'aula. Le rivela che il suo mondo è un programma virtuale: in realtà è la capitana di un'astronave, addormentata nel viaggio, mentre un disastro si avvicina alla nave...",
+    "macro_categoria": "film",
+    "sub_categoria": "CINA",
+    "generi": [
+      "14+",
+      "Avventura",
+      "Azione",
+      "Fantascienza"
+    ],
+    "attori": [
+      "Dylan Wang",
+      "Victoria Song",
+      "Zu Feng",
+      "Luo Haiqiong",
+      "Wang Duo"
+    ],
+    "url_poster_verticale": "https://mydrama.altervista.org/wp-content/uploads/2026/12/Per.Aspera.Ad_.Astra_.jpg",
+    "video_data": {
+      "is_serie": false,
+      "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/FILM/CINA/Per.Aspera.Ad.Astra.mp4"
+    }
+  },
+  {
     "id_progetto": "film-corea-my-love-my-bride-sub-ita-2014-001",
     "tipo": "film",
     "titolo": "My Love, My Bride sub ita (2014)",
