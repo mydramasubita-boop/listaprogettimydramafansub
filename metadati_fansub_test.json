@@ -1,5 +1,83 @@
 [
   {
+    "id_progetto": "drama-thailandia-my-grandpa-is-a-bl-writer-sub-ita-2-001",
+    "tipo": "serie",
+    "titolo": "My Grandpa Is a BL Writer sub ita (2026)",
+    "descrizione": "Somsak è un anziano scrittore di romanzi d’avventura che gestisce l’orfanotrofio fondato da suo nonno. Quando i romanzi non vendono più abbastanza per mantenere la struttura, decide di cimentarsi in un genere più popolare tra le nuove generazioni: il boys love. Il nipote Save, Gen Z convinto, decide di aiutarlo...",
+    "macro_categoria": "drama",
+    "sub_categoria": "THAILANDIA",
+    "generi": [
+      "14+",
+      "Commedia",
+      "Drammatico",
+      "LGBTQ+",
+      "BL",
+      "Famiglia"
+    ],
+    "attori": [
+      "Suprawat Pattamasoot",
+      "Plan Thanawat Koosuwan",
+      "Kong Montree Pattarachitphinyo",
+      "Wayne Falconer",
+      "Mam Pariya Wongrabieb",
+      "Fluke Jira Danbawornkiat"
+    ],
+    "url_poster_verticale": "https://mydrama.altervista.org/wp-content/uploads/2026/10/My-Grandpa-is-a-BL-Writer.jpg",
+    "video_data": {
+      "is_serie": true,
+      "episodi": [
+        {
+          "titolo_episodio": "01",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/THAILANDIA/my.grandpa/MyGrandpa.01.mp4"
+        },
+        {
+          "titolo_episodio": "02",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/THAILANDIA/my.grandpa/MyGrandpa.02.mp4"
+        },
+        {
+          "titolo_episodio": "03",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/THAILANDIA/my.grandpa/MyGrandpa.03.mp4"
+        },
+        {
+          "titolo_episodio": "04",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/THAILANDIA/my.grandpa/MyGrandpa.04.mp4"
+        },
+        {
+          "titolo_episodio": "05",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/THAILANDIA/my.grandpa/MyGrandpa.05.mp4"
+        },
+        {
+          "titolo_episodio": "06",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/THAILANDIA/my.grandpa/MyGrandpa.06.mp4"
+        },
+        {
+          "titolo_episodio": "07",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/THAILANDIA/my.grandpa/MyGrandpa.07.mp4"
+        },
+        {
+          "titolo_episodio": "08",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/THAILANDIA/my.grandpa/MyGrandpa.08.mp4"
+        },
+        {
+          "titolo_episodio": "09",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/THAILANDIA/my.grandpa/MyGrandpa.09.mp4"
+        },
+        {
+          "titolo_episodio": "10",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/THAILANDIA/my.grandpa/MyGrandpa.10.mp4"
+        },
+        {
+          "titolo_episodio": "11",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/THAILANDIA/my.grandpa/MyGrandpa.11.mp4"
+        },
+        {
+          "titolo_episodio": "12",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/THAILANDIA/my.grandpa/MyGrandpa.12.mp4"
+        }
+      ]
+    }
+  },
+  {
     "id_progetto": "film-cina-per-aspera-ad-astra-sub-ita-2026-001",
     "tipo": "film",
     "titolo": "Per Aspera Ad Astra sub ita (2026)",
