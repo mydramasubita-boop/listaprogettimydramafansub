@@ -1,5 +1,29 @@
 [
   {
+    "id_progetto": "film-corea-sky-and-ocean-sub-ita-2009-001",
+    "tipo": "film",
+    "titolo": "Sky and Ocean sub ita (2009)",
+    "descrizione": "Ha Neul è una violinista dal talento straordinario, che vive nel suo mondo e quasi non esce di casa. Ba Da è stata abbandonata dalla famiglia, Jin Goo ha perso i genitori da piccolo e consegna pizze. Tre solitudini che si incontrano, e grazie alla musica imparano cosa sono l'amicizia e l'amore...",
+    "macro_categoria": "film",
+    "sub_categoria": "Corea",
+    "generi": [
+      "Amicizia",
+      "Drammatico",
+      "Gioventù",
+      "Musica"
+    ],
+    "attori": [
+      "Jang Na Ra",
+      "Hyun Jyu Ni",
+      "Yoo Ah In"
+    ],
+    "url_poster_verticale": "https://mydrama.altervista.org/wp-content/uploads/2026/12/sky.and_.ocean_.jpg",
+    "video_data": {
+      "is_serie": false,
+      "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/FILM/COREA/Sky.and.Ocean.mp4"
+    }
+  },
+  {
     "id_progetto": "drama-thailandia-my-grandpa-is-a-bl-writer-sub-ita-2-001",
     "tipo": "serie",
     "titolo": "My Grandpa Is a BL Writer sub ita (2026)",
