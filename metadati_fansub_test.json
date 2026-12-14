@@ -1,5 +1,58 @@
 [
   {
+    "id_progetto": "drama-giappone-sugarless-sub-ita-2012-001",
+    "tipo": "serie",
+    "titolo": "Sugarless sub ita (2012)",
+    "descrizione": "Al liceo Kujima vige la legge della giungla: i ragazzi si affrontano a pugni per arrivare in cima alla scuola. Shiiba Gaku è appena arrivato e ha un solo obiettivo, prendersi il posto più alto. Peccato che le prime botte le prenda lui...",
+    "macro_categoria": "drama",
+    "sub_categoria": "GIAPPONE",
+    "generi": [
+      "14+",
+      "Azione",
+      "Commedia",
+      "Gioventù",
+      "Live Action",
+      "Scolastico"
+    ],
+    "attori": [
+      "Shirahama Alan",
+      "Suzuki Nobuyuki",
+      "Machida Keita",
+      "Sano Reo",
+      "Shokichi"
+    ],
+    "url_poster_verticale": "https://mydrama.altervista.org/wp-content/uploads/2026/10/sugarless.jpg",
+    "video_data": {
+      "is_serie": true,
+      "episodi": [
+        {
+          "titolo_episodio": "01",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/GIAPPONE/sugarless/Sugarless_Ep01.mp4"
+        },
+        {
+          "titolo_episodio": "02",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/GIAPPONE/sugarless/Sugarless_Ep02.mp4"
+        },
+        {
+          "titolo_episodio": "03",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/GIAPPONE/sugarless/Sugarless_Ep03.mp4"
+        },
+        {
+          "titolo_episodio": "04",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/GIAPPONE/sugarless/Sugarless_Ep04.mp4"
+        },
+        {
+          "titolo_episodio": "05",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/GIAPPONE/sugarless/Sugarless_Ep05.mp4"
+        },
+        {
+          "titolo_episodio": "06",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/GIAPPONE/sugarless/Sugarless_Ep06.mp4"
+        }
+      ]
+    }
+  },
+  {
     "id_progetto": "film-corea-sky-and-ocean-sub-ita-2009-001",
     "tipo": "film",
     "titolo": "Sky and Ocean sub ita (2009)",
