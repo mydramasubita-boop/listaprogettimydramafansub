@@ -1,5 +1,30 @@
 [
   {
+    "id_progetto": "film-corea-secret-zoo-sub-ita-2020-001",
+    "tipo": "film",
+    "titolo": "Secret Zoo sub ita (2020)",
+    "descrizione": "Tae Soo è un avvocato precario in un grande studio legale e spera di essere assunto in modo stabile. Per riuscirci gli viene affidato un incarico impossibile: far rinascere in tre mesi uno zoo in crisi, senza nemmeno un animale. La soluzione è tanto assurda quanto geniale...",
+    "macro_categoria": "film",
+    "sub_categoria": "Corea",
+    "generi": [
+      "14+",
+      "Commedia",
+      "Drammatico"
+    ],
+    "attori": [
+      "Ahn Jae Hong",
+      "Kang So Ra",
+      "Park Young Gyu",
+      "Kim Sung Oh",
+      "Jeon Yeo Been"
+    ],
+    "url_poster_verticale": "https://mydrama.altervista.org/wp-content/uploads/2026/12/secret.zoo_.jpg",
+    "video_data": {
+      "is_serie": false,
+      "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/FILM/COREA/Secret.Zoo.mp4"
+    }
+  },
+  {
     "id_progetto": "drama-giappone-sugarless-sub-ita-2012-001",
     "tipo": "serie",
     "titolo": "Sugarless sub ita (2012)",
