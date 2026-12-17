@@ -1,5 +1,82 @@
 [
   {
+    "id_progetto": "drama-cina-a-prophet-sub-ita-2026-001",
+    "tipo": "serie",
+    "titolo": "A Prophet sub ita (2026)",
+    "descrizione": "Una notte di nozze si trasforma in una strage: Shangguan Cheng Ming, rampollo di una ricca famiglia, perde tutto per colpa di una profezia che si avvera con precisione sinistra. Salvato da un uomo che gli svela l'inganno, decide di rispondere agli imbroglioni con le loro stesse armi...",
+    "macro_categoria": "drama",
+    "sub_categoria": "CINA",
+    "generi": [
+      "14+",
+      "Drammatico",
+      "Live Action",
+      "Mistero",
+      "Storico",
+      "Thriller"
+    ],
+    "attori": [
+      "Li Xian",
+      "Li Yi Tong",
+      "Wu Gang",
+      "Liu Guan Lin",
+      "Guo Jing Lin"
+    ],
+    "url_poster_verticale": "https://mydrama.altervista.org/wp-content/uploads/2026/12/a.prophet.jpg",
+    "video_data": {
+      "is_serie": true,
+      "episodi": [
+        {
+          "titolo_episodio": "01",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/a.prophet/A.Prophet.01.mp4"
+        },
+        {
+          "titolo_episodio": "02",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/a.prophet/A.Prophet.02.mp4"
+        },
+        {
+          "titolo_episodio": "03",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/a.prophet/A.Prophet.03.mp4"
+        },
+        {
+          "titolo_episodio": "04",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/a.prophet/A.Prophet.04.mp4"
+        },
+        {
+          "titolo_episodio": "05",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/a.prophet/A.Prophet.05.mp4"
+        },
+        {
+          "titolo_episodio": "06",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/a.prophet/A.Prophet.06.mp4"
+        },
+        {
+          "titolo_episodio": "07",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/a.prophet/A.Prophet.07.mp4"
+        },
+        {
+          "titolo_episodio": "08",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/a.prophet/A.Prophet.08.mp4"
+        },
+        {
+          "titolo_episodio": "09",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/a.prophet/A.Prophet.09.mp4"
+        },
+        {
+          "titolo_episodio": "10",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/a.prophet/A.Prophet.10.mp4"
+        },
+        {
+          "titolo_episodio": "11",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/a.prophet/A.Prophet.11.mp4"
+        },
+        {
+          "titolo_episodio": "12",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/a.prophet/A.Prophet.12.mp4"
+        }
+      ]
+    }
+  },
+  {
     "id_progetto": "film-corea-the-treacherous-sub-ita-2015-001",
     "tipo": "film",
     "titolo": "The Treacherous sub ita (2015)",
