@@ -1,5 +1,33 @@
 [
   {
+    "id_progetto": "film-corea-the-treacherous-sub-ita-2015-001",
+    "tipo": "film",
+    "titolo": "The Treacherous sub ita (2015)",
+    "descrizione": "Dopo aver eliminato chi era legato alla morte di sua madre, il principe Yeonsan sprofonda nella follia. Il suo vecchio amico Im Sung Jae e il padre di lui, nominati suoi fedeli ministri, ricevono l'ordine di raccogliere le donne più belle del regno. Ma una donna di umili origini entra a palazzo con un segreto...",
+    "macro_categoria": "film",
+    "sub_categoria": "Corea",
+    "generi": [
+      "18+",
+      "Drammatico",
+      "Politico",
+      "Storia Vera",
+      "Storico",
+      "Erotico"
+    ],
+    "attori": [
+      "Ju Ji Hoon",
+      "Kim Kang Woo",
+      "Im Ji Yeon",
+      "Lee Yoo Young",
+      "Chun Ho Jin"
+    ],
+    "url_poster_verticale": "https://mydrama.altervista.org/wp-content/uploads/2026/12/the.treacherous.jpg",
+    "video_data": {
+      "is_serie": false,
+      "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/FILM/COREA/The.Treacherous.mp4"
+    }
+  },
+  {
     "id_progetto": "film-corea-secret-zoo-sub-ita-2020-001",
     "tipo": "film",
     "titolo": "Secret Zoo sub ita (2020)",
