@@ -1,5 +1,105 @@
 [
   {
+    "id_progetto": "drama-cina-different-princess-sub-ita-2024-001",
+    "tipo": "serie",
+    "titolo": "Different Princess sub ita (2024",
+    "descrizione": "Hua Qing Ge scrive romanzi online. Quando i lettori si ribellano al finale tragico che ha scritto, si ritrova dentro la sua stessa storia nei panni di una promessa sposa destinata a morire per mano del marito, il terzo principe Ji Chu. Sa come andrà a finire, quindi la sera delle nozze scappa. Ma una trama conosciuta a memoria non basta a restare al sicuro...",
+    "macro_categoria": "drama",
+    "sub_categoria": "CINA",
+    "generi": [
+      "Costume",
+      "Fantasy",
+      "Mistero",
+      "Storico",
+      "Romantico"
+    ],
+    "attori": [
+      "Song Yi Ren",
+      "Ding Ze Ren",
+      "Zhu Rong Jun",
+      "Sun Zu Jun",
+      "Zhang Yue Nan"
+    ],
+    "url_poster_verticale": "https://mydrama.altervista.org/wp-content/uploads/2026/12/different.princess.jpg",
+    "video_data": {
+      "is_serie": true,
+      "episodi": [
+        {
+          "titolo_episodio": "01",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/different.princess/different.princess.01_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "02",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/different.princess/different.princess.02_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "03",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/different.princess/different.princess.03_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "04",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/different.princess/different.princess.04_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "05",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/different.princess/different.princess.05_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "06",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/different.princess/different.princess.06_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "07",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/different.princess/different.princess.07_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "08",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/different.princess/different.princess.08_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "09",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/different.princess/different.princess.09_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "10",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/different.princess/different.princess.10_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "11",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/different.princess/different.princess.11_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "12",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/different.princess/different.princess.12_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "13",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/different.princess/different.princess.13_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "14",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/different.princess/different.princess.14_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "15",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/different.princess/different.princess.15_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "16",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/different.princess/different.princess.16_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "17",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/different.princess/different.princess.17_ITA.mp4"
+        },
+        {
+          "titolo_episodio": "18",
+          "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/DRAMA/CINA/different.princess/different.princess.18_ITA.mp4"
+        }
+      ]
+    }
+  },
+  {
     "id_progetto": "film-corea-inseparable-bros-sub-ita-2019-001",
     "tipo": "film",
     "titolo": "Inseparable Bros sub ita (2019)",
