@@ -1,5 +1,29 @@
 [
   {
+    "id_progetto": "film-giappone-it-all-began-when-i-met-you-sub-ita-001",
+    "tipo": "film",
+    "titolo": "It All Began When I Met You sub ita (2013)",
+    "descrizione": "Vigilia di Natale alla stazione di Tokyo. Un presidente che non si fida di nessuno, una coppia che vive a distanza, una ragazza che sta per rinunciare al sogno di fare l'attrice, un macchinista che ha pochi mesi di vita. Sei storie diverse, e un solo posto in cui si incrociano...",
+    "macro_categoria": "film",
+    "sub_categoria": "Giappone",
+    "generi": [
+      "14+",
+      "Romantico"
+    ],
+    "attori": [
+      "Tamaki Hiroshi",
+      "Takanashi Rin",
+      "Kimura Fumino",
+      "Higashide Masahiro",
+      "Honda Tsubasa"
+    ],
+    "url_poster_verticale": "https://mydrama.altervista.org/wp-content/uploads/2026/12/It-All-Began-When-I-Met-You.jpg",
+    "video_data": {
+      "is_serie": false,
+      "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/FILM/GIAPPONE/It_All_Began_When_I_Met_You.mp4"
+    }
+  },
+  {
     "id_progetto": "drama-cina-different-princess-sub-ita-2024-001",
     "tipo": "serie",
     "titolo": "Different Princess sub ita (2024",
