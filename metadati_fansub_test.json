@@ -1,5 +1,31 @@
 [
   {
+    "id_progetto": "film-cina-once-upon-a-time-in-the-middle-east-001",
+    "tipo": "film",
+    "titolo": "Once Upon a Time in the Middle East sub ita (2026)",
+    "descrizione": "Xu Fu è un cuoco pieno di debiti che lascia la Cina per fare lo chef in un ristorante cinese in Medio Oriente. Con il direttore Ma Jun Sheng fa del locale un posto affollato, finché scoppia la guerra. Tra le bombe, la cucina diventa l'ultimo rifugio per chi non ha altro...",
+    "macro_categoria": "film",
+    "sub_categoria": "CINA",
+    "generi": [
+      "14+",
+      "Commedia",
+      "Guerra",
+      "Cucina",
+      "Drammatico"
+    ],
+    "attori": [
+      "Shen Teng",
+      "Jiang Qi Ming",
+      "Aarif Rahman",
+      "Zhang Xi Wei"
+    ],
+    "url_poster_verticale": "https://mydrama.altervista.org/wp-content/uploads/2026/12/Once.Upon_.a.Time_.in_.the_.Middle.East_.jpg",
+    "video_data": {
+      "is_serie": false,
+      "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/FILM/CINA/Once.Upon.a.Time.in.the.Middle.East.mp4"
+    }
+  },
+  {
     "id_progetto": "film-giappone-impossibility-defense-sub-ita-2018-001",
     "tipo": "film",
     "titolo": "Impossibility Defense sub ita (2018)",
