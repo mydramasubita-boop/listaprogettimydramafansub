@@ -1,5 +1,30 @@
 [
   {
+    "id_progetto": "film-corea-deranged-sub-ita-2012-001",
+    "tipo": "film",
+    "titolo": "Deranged sub ita (2012)",
+    "descrizione": "Sul fiume Han iniziano a comparire corpi smagriti, e poi in tutto il Paese. La causa è un parassita che spinge chi lo ospita a gettarsi in acqua. Mentre il governo isola gli infetti, un venditore di farmaci scopre che la sua famiglia è contagiata e cerca la cura, fino a toccare qualcosa di molto più grande dell'epidemia...",
+    "macro_categoria": "film",
+    "sub_categoria": "Corea",
+    "generi": [
+      "14+",
+      "Medico",
+      "Mistero",
+      "Thriller"
+    ],
+    "attori": [
+      "Kim Myung Min",
+      "Moon Jeong Hee",
+      "Kim Dong Wan",
+      "Lee Ha Nee"
+    ],
+    "url_poster_verticale": "https://mydrama.altervista.org/wp-content/uploads/2026/12/Deranged.jpg",
+    "video_data": {
+      "is_serie": false,
+      "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/FILM/COREA/Deranged.mp4"
+    }
+  },
+  {
     "id_progetto": "film-cina-once-upon-a-time-in-the-middle-east-001",
     "tipo": "film",
     "titolo": "Once Upon a Time in the Middle East sub ita (2026)",
