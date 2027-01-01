@@ -1,5 +1,33 @@
 [
   {
+    "id_progetto": "film-corea-the-concubine-sub-ita-2012-001",
+    "tipo": "film",
+    "titolo": "The Concubine sub ita (2012)",
+    "descrizione": "Hwa Yeon è la figlia di un nobile e ama Kwon Yoo, l'uomo che ha salvato la vita di suo padre. Anche il principe Seong Won se ne innamora, ma sua madre, la regina madre, non vuole quell'unione e trama per farne la concubina del re, suo figliastro. Da quel momento il palazzo si riempie di veleni, gelosie e alleanze pericolose, e per Hwa Yeon ogni scelta diventa una trappola...",
+    "macro_categoria": "film",
+    "sub_categoria": "Corea",
+    "generi": [
+      "18+",
+      "Drammatico",
+      "Erotico",
+      "Politico",
+      "Storico",
+      "Romantico"
+    ],
+    "attori": [
+      "Cho Yeo Jung",
+      "Kim Dong Wook",
+      "Kim Min Joon",
+      "Park Chul Min",
+      "Ahn Suk Hwan"
+    ],
+    "url_poster_verticale": "https://mydrama.altervista.org/wp-content/uploads/2027/01/the.concubine6.jpg",
+    "video_data": {
+      "is_serie": false,
+      "url_video": "https://wh1373514.ispot.cc/wp/wp-content/MY%20DRAMA%20TV/FILM/COREA/The.Concubine.mp4"
+    }
+  },
+  {
     "id_progetto": "film-corea-deranged-sub-ita-2012-001",
     "tipo": "film",
     "titolo": "Deranged sub ita (2012)",
